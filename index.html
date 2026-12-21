@@ -23,6 +23,11 @@
   .card p{margin:0 0 14px;color:var(--muted)}
   .tags{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px;padding:0;list-style:none}
   .tags li{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+  .shot{width:210px;flex:0 0 auto;border:1px solid var(--line);border-radius:12px;display:block}
+  .cardrow{display:flex;gap:24px;align-items:flex-start}
+  .cardbody{flex:1 1 auto;min-width:0}
+  @media (max-width:620px){.cardrow{flex-direction:column}.shot{width:190px}}
+  .note{font-size:13px;color:var(--muted);margin:10px 0 0}
   .links{display:flex;gap:18px;font-size:14px;font-weight:600}
   footer{margin-top:64px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px}
 </style>
@@ -39,18 +44,25 @@
 
   <h2>Work</h2>
   <div class="card">
-    <h3>Deutsch Sahla</h3>
-    <p>A German-learning app for Arabic speakers: 52 video lessons, topic search, installable on a phone and usable fully offline.</p>
-    <ul class="tags">
-      <li>HTML / CSS / JS</li>
-      <li>Progressive Web App</li>
-      <li>Service worker, offline cache</li>
-      <li>GitHub Pages</li>
-    </ul>
-    <div class="links">
-      <a href="https://moussamenhou.github.io/deutschsahla/">Live app</a>
-      <a href="https://github.com/moussamenhou/deutschsahla">Source</a>
+    <div class="cardrow">
+      <img class="shot" src="deutsch-sahla.png" alt="Deutsch Sahla lesson list on a phone">
+      <div class="cardbody">
+        <h3>Deutsch Sahla</h3>
+        <p>A German-learning app for Arabic speakers: 52 video lessons with search, built as an installable web app. The lesson list opens without a connection; videos stream when online.</p>
+        <ul class="tags">
+          <li>HTML / CSS / JS</li>
+          <li>Progressive Web App</li>
+          <li>Service worker</li>
+          <li>GitHub Pages</li>
+        </ul>
+        <div class="links">
+          <a href="https://moussamenhou.github.io/deutschsahla/">Live app</a>
+          <a href="https://github.com/moussamenhou/deutschsahla">Source</a>
+        </div>
+        <p class="note">The live app is code-protected; access code on request.</p>
+      </div>
     </div>
+  </div>
   </div>
 
   <footer>
