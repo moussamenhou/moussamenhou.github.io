@@ -45,9 +45,9 @@
     en: 'Moussa Menhou — complete web products, Arabic first'
   };
   var DESCS = {
-    ar: 'موسى منهو، مطوّر ويب من مكناس. أربعة منتجات تعمل اليوم على الإنترنت: مواقع للعيادات، أداة سيرة ذاتية ألمانية، موقع مطعم مع طلب، وتطبيق لتعلّم الألمانية.',
-    fr: 'Moussa Menhou, développeur web à Meknès. Quatre produits en ligne : sites pour cabinets, outil de CV allemand, site de restaurant avec commande, application d\u2019allemand.',
-    en: 'Moussa Menhou, web developer in Meknes. Four live products: clinic websites, a German CV tool, a restaurant site with ordering, and a German learning app.'
+    ar: 'موسى منهو، مطوّر ويب من مكناس. خمسة منتجات تعمل اليوم على الإنترنت: منصة SAHLA للعمل في ألمانيا، مواقع للعيادات، أداة سيرة ذاتية ألمانية، موقع مطعم مع طلب، وتطبيق لتعلّم الألمانية.',
+    fr: 'Moussa Menhou, développeur web à Meknès. Cinq produits en ligne : la plateforme SAHLA pour travailler en Allemagne, des sites pour cabinets, un outil de CV allemand, un site de restaurant avec commande, une application d\u2019allemand.',
+    en: 'Moussa Menhou, web developer in Meknes. Five live products: the SAHLA platform for working in Germany, clinic websites, a German CV tool, a restaurant site with ordering, and a German learning app.'
   };
 
   var FR = {
@@ -58,14 +58,18 @@
     'nav.contact': 'Contact',
     'hero.eyebrow': 'Meknès, Maroc — développeur web',
     'hero.h1': 'Je construis des produits web <span class="hl">complets</span>, en arabe d\u2019abord.',
-    'hero.lead': 'Quatre produits en ligne aujourd\u2019hui. Chacun construit de zéro : le design, le code, la mise en ligne. Sans framework et sans serveur.',
+    'hero.lead': 'Cinq produits en ligne aujourd\u2019hui. Chacun construit de zéro : le design, le code, la mise en ligne. Sans framework et sans serveur.',
     'hero.cta1': 'Voir les projets',
     'hero.cta2': 'Me contacter',
     'fact.1': 'produits en ligne',
     'fact.2': 'leçons dans DeutschSahla',
     'fact.3': 'framework, zéro serveur',
     'work.eyebrow': 'Projets',
-    'work.h2': 'Quatre produits, tous en ligne aujourd\u2019hui.',
+    'work.h2': 'Cinq produits, tous en ligne aujourd\u2019hui.',
+    'sahla.kicker': 'Plateforme complète · quatre étapes · du CV à l\u2019entretien',
+    'sahla.desc': 'Une plateforme en arabe qui mène de « je veux travailler en Allemagne » à « j\u2019ai un entretien » : CV allemand gratuit, lettre de motivation construite sur l\u2019annonce que vous collez pour 50 DH une seule fois, 33 questions d\u2019entretien avec réponse allemande modèle et explication en arabe, et un entraînement qui mesure ce que vous écrivez ou enregistrez. La progression est enregistrée dans votre compte.',
+    'sahla.tech3': 'compte et progression',
+    'visible.sub': 'Sites pour cabinets · livrés en 48 h',
     'work.lead': 'Ouvrez-les vous-même. Pas de maquettes ni de captures truquées : voilà ce que voit un visiteur.',
     'visible.kicker': 'Sites pour cabinets · livrés en 48 h',
     'visible.desc': 'Un site prêt pour les cabinets dentaires et médicaux : version arabe et version française, bouton de rendez-vous sur WhatsApp, en ligne en 48 heures. 1 900 DH, une seule fois, sans abonnement.',
@@ -107,14 +111,18 @@
     'nav.contact': 'Contact',
     'hero.eyebrow': 'Meknes, Morocco — web developer',
     'hero.h1': 'I build <span class="hl">complete</span> web products, Arabic first.',
-    'hero.lead': 'Four products live today. Each one built from scratch: the design, the code, the launch. No framework, no server.',
+    'hero.lead': 'Five products live today. Each one built from scratch: the design, the code, the launch. No framework, no server.',
     'hero.cta1': 'See the work',
     'hero.cta2': 'Get in touch',
     'fact.1': 'products live',
     'fact.2': 'lessons in DeutschSahla',
     'fact.3': 'frameworks, zero servers',
     'work.eyebrow': 'Work',
-    'work.h2': 'Four products, all live today.',
+    'work.h2': 'Five products, all live today.',
+    'sahla.kicker': 'Complete platform · four stages · from CV to interview',
+    'sahla.desc': 'An Arabic platform that takes you from “I want to work in Germany” to “I have an interview”: a free German CV, a cover letter built on the job ad you paste for 50 DH once, 33 interview questions with a model German answer and an Arabic explanation, and a practice screen that measures what you write or record. Progress is saved in your account.',
+    'sahla.tech3': 'account and progress',
+    'visible.sub': 'Sites for clinics · delivered in 48 hours',
     'work.lead': 'Open them yourself. No mockups, no staged screenshots: this is what a visitor sees.',
     'visible.kicker': 'Sites for clinics · delivered in 48 hours',
     'visible.desc': 'A ready site for dental and medical practices: an Arabic version and a French one, a WhatsApp booking button, online in 48 hours. 1,900 DH, paid once, no subscription.',
