@@ -1,98 +1,202 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Moussa Menhou</title>
-<meta name="description" content="Moussa Menhou - web apps and interfaces.">
-<style>
-  :root{--ink:#15130f;--paper:#f6f1e6;--muted:#6b6357;--line:#e2d9c8;--accent:#1f6f4a;}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-  .wrap{max-width:760px;margin:0 auto;padding:56px 22px 90px}
-  header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:18px}
-  .name{font-size:20px;font-weight:700;letter-spacing:-.01em}
-  .meta{color:var(--muted);font-size:14px}
-  .contact{display:flex;gap:14px;flex-wrap:wrap;font-size:15px;font-weight:600;margin-top:6px}
-  a{color:var(--accent);text-decoration:none}
-  a:hover{text-decoration:underline}
-  h1{font-size:38px;line-height:1.15;letter-spacing:-.02em;margin:44px 0 14px;font-weight:700}
-  .lede{font-size:18px;color:var(--muted);max-width:56ch;margin:0 0 44px}
-  h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:52px 0 18px}
-  .card{border:1px solid var(--line);border-radius:14px;padding:22px;background:#fffdf8}
-  .card h3{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}
-  .card p{margin:0 0 14px;color:var(--muted)}
-  .tags{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px;padding:0;list-style:none}
-  .tags li{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
-  .shot{width:210px;flex:0 0 auto;border:1px solid var(--line);border-radius:12px;display:block}
-  .cardrow{display:flex;gap:24px;align-items:flex-start}
-  .cardbody{flex:1 1 auto;min-width:0}
-  @media (max-width:620px){.cardrow{flex-direction:column}.shot,.shot.wide{width:100%}}
-  .card+.card{margin-top:18px}
-  .shot.wide{width:300px}
-  .note{font-size:13px;color:var(--muted);margin:10px 0 0}
-  .links{display:flex;gap:18px;font-size:14px;font-weight:600}
-  footer{margin-top:64px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>موسى منهو — منتجات ويب كاملة، عربية أولاً</title>
+<meta name="description" content="موسى منهو، مطوّر ويب من مكناس. أربعة منتجات تعمل اليوم على الإنترنت: مواقع للعيادات، أداة سيرة ذاتية ألمانية، موقع مطعم مع طلب، وتطبيق لتعلّم الألمانية.">
+<meta name="theme-color" content="#F7F3EA">
+<meta property="og:title" content="موسى منهو — منتجات ويب كاملة، عربية أولاً">
+<meta property="og:description" content="أربعة منتجات تعمل اليوم على الإنترنت. تصميم وكود ونشر، بلا إطار عمل وبلا خادم.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_MA">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/alex-ar.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
-<body>
-<div class="wrap">
-  <header>
-    <div>
-      <div class="name">Moussa Menhou</div>
-      <div class="contact"><a href="mailto:moussa.menhou@gmail.com">moussa.menhou@gmail.com</a><a href="tel:+212639766974">+212 639 766 974</a></div>
+<body id="top">
+<a class="skip" href="#work">تجاوز إلى العمل</a>
+
+<nav class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="موسى منهو">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32"><rect width="32" height="32" rx="9" fill="#17453C"/><path d="M8.6 22.4V9.6h3.1l4.3 7.2 4.3-7.2h3.1v12.8h-2.9v-7.9l-3.7 6.2h-1.6l-3.7-6.2v7.9H8.6Z" fill="#F7F3EA"/></svg>
+      </span>
+      <span class="brand-txt">
+        <b data-i18n="brand.name">موسى منهو</b>
+        <i data-i18n="brand.role">مطوّر ويب · مكناس</i>
+      </span>
+    </a>
+
+    <div class="nav-links">
+      <a href="#work" data-i18n="nav.work">العمل</a>
+      <a href="#method" data-i18n="nav.method">الطريقة</a>
+      <a href="#contact" data-i18n="nav.contact">تواصل</a>
     </div>
-    <div class="meta">Meknes, Morocco</div>
-  </header>
 
-  <h1>I build small, fast web apps.</h1>
-  <p class="lede">Front-end and product work: interfaces that load quickly, work on a phone, and keep working without a connection.</p>
+    <div class="lang" role="group" aria-label="اللغة">
+      <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+      <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</nav>
 
-  <h2>Work</h2>
-  <div class="card">
-    <div class="cardrow">
-      <img class="shot" src="deutsch-sahla.png" alt="Deutsch Sahla lesson list on a phone">
-      <div class="cardbody">
-        <h3>Deutsch Sahla</h3>
-        <p>A German-learning app for Arabic speakers: 52 video lessons with search, built as an installable web app. The lesson list opens without a connection; videos stream when online.</p>
-        <ul class="tags">
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="hero.eyebrow"><span class="dot"></span> مكناس، المغرب — مطوّر ويب</p>
+    <h1 class="h-hero" data-i18n="hero.h1">أبني منتجات ويب <span class="hl">كاملة</span>، عربية أولاً.</h1>
+    <p class="lead" data-i18n="hero.lead">أربعة منتجات تعمل اليوم على الإنترنت. بنيت كل واحد منها من الصفر: التصميم، الكود، والنشر — بلا إطار عمل وبلا خادم.</p>
+    <div class="hero-cta">
+      <a class="btn btn-solid" href="#work" data-i18n="hero.cta1">شاهد العمل</a>
+      <a class="btn btn-quiet" href="#contact" data-i18n="hero.cta2">تواصل معي</a>
+    </div>
+
+    <ul class="facts">
+      <li><b>4</b><span data-i18n="fact.1">منتجات حية على الإنترنت</span></li>
+      <li><b>52</b><span data-i18n="fact.2">درساً في DeutschSahla</span></li>
+      <li><b>0</b><span data-i18n="fact.3">إطار عمل، صفر خادم</span></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="section" id="work">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><span class="num">01</span> <span data-i18n="work.eyebrow">العمل</span></p>
+      <h2 class="h-sec" data-i18n="work.h2">أربعة منتجات، كلها على الإنترنت الآن.</h2>
+      <p class="lead" data-i18n="work.lead">اضغط على أي واحد منها وافتحه بنفسك. لا صور مركّبة ولا نسخ تجريبية: هذا ما يراه الزائر.</p>
+    </header>
+
+    <!-- featured -->
+    <article class="featured reveal">
+      <div class="f-copy">
+        <p class="f-kicker" data-i18n="visible.kicker">مواقع للعيادات · تسليم في 48 ساعة</p>
+        <h3 class="f-title">Visible</h3>
+        <p class="f-desc" data-i18n="visible.desc">موقع جاهز للعيادات ومراكز الأسنان: نسخة عربية ونسخة فرنسية، زر موعد على واتساب، والموقع على الإنترنت في 48 ساعة. 1900 درهم، دفعة واحدة، بلا اشتراك.</p>
+        <ul class="tech">
           <li>HTML / CSS / JS</li>
-          <li>Progressive Web App</li>
-          <li>Service worker</li>
+          <li data-i18n="visible.tech2">عربي + فرنسي</li>
           <li>GitHub Pages</li>
         </ul>
         <div class="links">
-          <a href="https://moussamenhou.github.io/deutschsahla/">Live app</a>
-          <a href="https://github.com/moussamenhou/deutschsahla">Source</a>
+          <a class="go" href="https://moussamenhou.github.io/visible/" target="_blank" rel="noopener">
+            <span data-i18n="visit">زيارة الموقع</span> <span aria-hidden="true">↗</span>
+          </a>
+          <a class="src" href="https://github.com/moussamenhou/visible" target="_blank" rel="noopener" data-i18n="source">المصدر</a>
         </div>
       </div>
-    </div>
-  </div>
+      <a class="f-shot shot" href="https://moussamenhou.github.io/visible/" target="_blank" rel="noopener" aria-label="Visible">
+        <span class="chrome" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="url">moussamenhou.github.io/visible</span></span>
+        <img src="assets/img/visible.webp" width="1440" height="900" alt="الصفحة الرئيسية لموقع Visible: عنوان كبير بالفرنسية وزر «Commander mon site — 1 900 DH»" loading="eager" fetchpriority="high">
+      </a>
+    </article>
 
-  <div class="card">
-    <div class="cardrow">
-      <img class="shot wide" src="alwan-shot.png" alt="Alwan Zitoun restaurant site">
-      <div class="cardbody">
-        <h3>Alwan Zitoun</h3>
-        <p>A restaurant site in Arabic, right to left: menu with categories, a cart that survives a refresh, delivery or pickup, and an order summary built on the page the way a live version would send it. No framework, no build step, no backend.</p>
-        <ul class="tags">
-          <li>HTML / CSS / JS</li>
-          <li>RTL layout</li>
-          <li>localStorage cart</li>
-          <li>Order flow</li>
-        </ul>
-        <div class="links">
-          <a href="https://moussamenhou.github.io/alwan-zitoun/">Live site</a>
-          <a href="https://github.com/moussamenhou/alwan-zitoun">Source</a>
+    <div class="cards">
+      <article class="card reveal">
+        <a class="shot" href="https://moussamenhou.github.io/bewerbung-sahla/" target="_blank" rel="noopener" aria-label="Bewerbung Sahla">
+          <span class="chrome" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="url">…/bewerbung-sahla</span></span>
+          <img src="assets/img/bewerbung.webp" width="1440" height="900" alt="واجهة Bewerbung Sahla: عنوان عربي كبير على خلفية داكنة وصفحة سيرة ذاتية ألمانية بجانبه" loading="lazy">
+        </a>
+        <div class="card-b">
+          <h3>Bewerbung Sahla</h3>
+          <p class="sub" data-i18n="bewerbung.sub">من العربية إلى ملف ألماني</p>
+          <p class="desc" data-i18n="bewerbung.desc">استمارة بالعربية تخرج سيرة ذاتية ألمانية (Lebenslauf) ورسالة تحفيزية (Anschreiben) مكتوبة على قياس إعلان الوظيفة، جاهزة للطباعة على A4.</p>
+          <ul class="tech"><li>ES modules</li><li data-i18n="bewerbung.tech2">PDF من المتصفح</li><li data-i18n="bewerbung.tech3">تخزين محلي</li></ul>
+          <p class="note" data-i18n="bewerbung.note">السيرة الذاتية مجانية، والرسالة 50 درهماً.</p>
+          <div class="links">
+            <a class="go" href="https://moussamenhou.github.io/bewerbung-sahla/" target="_blank" rel="noopener"><span data-i18n="visit">زيارة الموقع</span> <span aria-hidden="true">↗</span></a>
+            <a class="src" href="https://github.com/moussamenhou/bewerbung-sahla" target="_blank" rel="noopener" data-i18n="source">المصدر</a>
+          </div>
         </div>
-        <p class="note">Demo: an unofficial concept, prices and photos are illustrative, and orders are not sent anywhere.</p>
-      </div>
+      </article>
+
+      <article class="card reveal">
+        <a class="shot" href="https://moussamenhou.github.io/alwan-zitoun/" target="_blank" rel="noopener" aria-label="ألوان الزيتون">
+          <span class="chrome" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="url">…/alwan-zitoun</span></span>
+          <img src="assets/img/alwan.webp" width="1440" height="900" alt="موقع ألوان الزيتون: صورة طبق مأكولات بحرية كبيرة وعنوان عربي وزرّا القائمة والطلب" loading="lazy">
+        </a>
+        <div class="card-b">
+          <h3 data-i18n="alwan.title">ألوان الزيتون</h3>
+          <p class="sub" data-i18n="alwan.sub">موقع مطعم مع طلب أونلاين</p>
+          <p class="desc" data-i18n="alwan.desc">موقع مطعم مأكولات بحرية في مكناس: قائمة بأقسام، سلة تُحفظ بعد إعادة تحميل الصفحة، واختيار بين الأكل في المطعم والتوصيل.</p>
+          <ul class="tech"><li>RTL</li><li>localStorage</li><li data-i18n="alwan.tech3">سلة وطلب</li></ul>
+          <p class="note" data-i18n="alwan.note">نموذج عرض: الأسعار والصور توضيحية، والطلب لا يُرسل إلى أي جهة.</p>
+          <div class="links">
+            <a class="go" href="https://moussamenhou.github.io/alwan-zitoun/" target="_blank" rel="noopener"><span data-i18n="visit">زيارة الموقع</span> <span aria-hidden="true">↗</span></a>
+            <a class="src" href="https://github.com/moussamenhou/alwan-zitoun" target="_blank" rel="noopener" data-i18n="source">المصدر</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <a class="shot" href="https://moussamenhou.github.io/deutschsahla/" target="_blank" rel="noopener" aria-label="DeutschSahla">
+          <span class="chrome" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="url">…/deutschsahla</span></span>
+          <img src="assets/img/deutsch.webp" width="1440" height="900" alt="تطبيق DeutschSahla: قائمة دروس بالألمانية مرقّمة على خلفية داكنة" loading="lazy">
+        </a>
+        <div class="card-b">
+          <h3>DeutschSahla</h3>
+          <p class="sub" data-i18n="deutsch.sub">تطبيق لتعلّم الألمانية</p>
+          <p class="desc" data-i18n="deutsch.desc">52 موضوعاً بفيديو لامتحان TELC B2، مع بحث وتثبيت على الشاشة الرئيسية. قائمة الدروس تفتح بلا اتصال.</p>
+          <ul class="tech"><li>PWA</li><li>Service worker</li><li data-i18n="deutsch.tech3">52 فيديو</li></ul>
+          <div class="links">
+            <a class="go" href="https://moussamenhou.github.io/deutschsahla/" target="_blank" rel="noopener"><span data-i18n="visit">زيارة الموقع</span> <span aria-hidden="true">↗</span></a>
+            <a class="src" href="https://github.com/moussamenhou/deutschsahla" target="_blank" rel="noopener" data-i18n="source">المصدر</a>
+          </div>
+        </div>
+      </article>
     </div>
   </div>
+</section>
 
-  <footer>
-    <a href="https://github.com/moussamenhou">github.com/moussamenhou</a>
-  </footer>
-</div>
+<section class="section band" id="method">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><span class="num">02</span> <span data-i18n="method.eyebrow">الطريقة</span></p>
+      <h2 class="h-sec" data-i18n="method.h2">كيف أبني.</h2>
+    </header>
+    <ol class="how">
+      <li class="reveal">
+        <span class="how-n">01</span>
+        <h3 data-i18n="how.1.t">بلا إطار عمل</h3>
+        <p data-i18n="how.1.p">HTML وCSS وJavaScript فقط. لا حزم ثقيلة ولا خطوة بناء، فالصفحة تفتح بسرعة وتبقى تعمل بعد سنوات.</p>
+      </li>
+      <li class="reveal">
+        <span class="how-n">02</span>
+        <h3 data-i18n="how.2.t">عربية أولاً</h3>
+        <p data-i18n="how.2.p">التصميم يبدأ من اليمين: الشبكة والخطوط والمسافات. ليست ترجمة ملصقة على قالب إنجليزي.</p>
+      </li>
+      <li class="reveal">
+        <span class="how-n">03</span>
+        <h3 data-i18n="how.3.t">من الفكرة إلى النشر</h3>
+        <p data-i18n="how.3.p">التصميم والكود والنشر على GitHub Pages. بلا خادم ولا فاتورة شهرية.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <p class="eyebrow"><span class="num">03</span> <span data-i18n="contact.eyebrow">تواصل</span></p>
+        <h2 class="h-foot" data-i18n="contact.h2">هل لديك مشروع؟</h2>
+        <p class="foot-lead" data-i18n="contact.lead">اكتب لي وأخبرني بما تحتاجه. أجيب في أقرب وقت، وأعطيك تصوراً واضحاً قبل أن نبدأ.</p>
+      </div>
+      <ul class="contact">
+        <li><a href="mailto:moussa.menhou@gmail.com">moussa.menhou@gmail.com</a></li>
+        <li><a href="https://wa.me/212639766974" target="_blank" rel="noopener">+212 639 766 974</a></li>
+        <li><a href="https://github.com/moussamenhou" target="_blank" rel="noopener">github.com/moussamenhou</a></li>
+      </ul>
+    </div>
+    <p class="fine"><span data-i18n="foot.fine">كل المشاريع منشورة على GitHub Pages. هذه الصفحة بلا تتبّع وبلا كوكيز.</span> <span class="copy">© <span id="year">2026</span> <span data-i18n="brand.name">موسى منهو</span></span></p>
+  </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>
